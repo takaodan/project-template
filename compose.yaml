@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+    working_dir: /app
+    volumes:
+      - .:/app
+      - node_modules:/app/node_modules
+    # Dev Container起動中はシェル待機させ、開発サーバー等は必要に応じて起動する
+    command: sleep infinity
+
+volumes:
+  node_modules:

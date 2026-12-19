@@ -1,0 +1,50 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+node_modules
+dist
+dist-ssr
+coverage
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local environment variables, overrides, and secrets
+.env
+.env.*
+!.env.example
+compose.override.yaml
+*.key
+*.pem
+htpasswd
+*.htpasswd
+.cloudflared/
+
+# Local notes and backups
+handover.md
+.local-backups/
+
+# Local agent skills
+/skills/
+/skills-lock.json
+/data/skills/
+/.agents/
+/.claude/
+/.codex/
+/.cursor/
+/.gemini/
+/.windsurf/

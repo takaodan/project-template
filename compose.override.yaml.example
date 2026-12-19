@@ -1,0 +1,8 @@
+# 個人環境用のマウント設定例
+# compose.override.yaml としてコピーして利用する（.gitignoreで除外済み）
+services:
+  app:
+    volumes:
+      - ${HOME}/.codex:/home/node/.codex
+      - ${HOME}/.config/gh:/home/node/.config/gh
+      - ${HOME}/.gemini/GEMINI.md:/home/node/.gemini/GEMINI.md
