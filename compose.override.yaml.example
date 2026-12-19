@@ -6,3 +6,5 @@ services:
       - ${HOME}/.codex:/home/node/.codex
       - ${HOME}/.config/gh:/home/node/.config/gh
       - ${HOME}/.gemini/GEMINI.md:/home/node/.gemini/GEMINI.md
+      # dotfiles のスキルをコンテナ内でも参照する場合はコメントを外す
+      # - ${HOME}/.agents/skills:/home/node/.agents/skills:ro
